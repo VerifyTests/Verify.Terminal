@@ -19,6 +19,6 @@
     <PackageVersion Include="Verify.XunitV3" Version="33.9.0" />
     <PackageVersion Include="xunit.v3" Version="4.0.4" />
     <PackageVersion Include="MinVer" PrivateAssets="All" Version="8.0.0" />
-    <PackageVersion Include="Roslynator.Analyzers" Version="5.0.1" />
+    <PackageVersion Include="Roslynator.Analyzers" Version="5.1.0" />
   </ItemGroup>
 </Project>
